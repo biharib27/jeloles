@@ -1,0 +1,14 @@
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\bin\Debug\net8.0\jeloles.exe
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\bin\Debug\net8.0\jeloles.deps.json
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\bin\Debug\net8.0\jeloles.runtimeconfig.json
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\bin\Debug\net8.0\jeloles.dll
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\bin\Debug\net8.0\jeloles.pdb
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.AssemblyInfoInputs.cache
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.AssemblyInfo.cs
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.csproj.CoreCompileInputs.cache
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.dll
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\refint\jeloles.dll
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.pdb
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\jeloles.genruntimeconfig.cache
+C:\Users\bihari.balazs\source\repos\jeloles\jeloles\obj\Debug\net8.0\ref\jeloles.dll
